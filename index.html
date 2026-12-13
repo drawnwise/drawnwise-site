@@ -71,7 +71,7 @@ button,input,select,textarea{font-family:inherit}
 .shot figcaption{position:absolute;right:12px;top:12px;font-size:12px;font-weight:600;color:#fff;background:rgba(0,0,0,.72);border:1px solid #2a2d33;border-radius:99px;padding:4px 10px}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:960px;margin:8px auto 0;padding:0 16px}
 .facts>div{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:16px 8px;background:var(--bg2);border:1px solid var(--line);border-radius:14px}
-.facts i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;color:var(--g);background:color-mix(in srgb,var(--g) 14%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,var(--g) 30%,transparent)}
+.facts i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;color:var(--ink);box-shadow:0 0 0 1px var(--line)}
 .facts svg{width:18px;height:18px}
 .facts p{margin:0}
 .facts b{display:block;font-size:16px;font-weight:600;letter-spacing:-.01em}
@@ -99,7 +99,7 @@ button,input,select,textarea{font-family:inherit}
 /* steps */
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
 .steps li{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
-.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:13px;font-weight:600;color:var(--g);background:color-mix(in srgb,var(--g) 14%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,var(--g) 30%,transparent)}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:13px;font-weight:600;color:var(--ink);box-shadow:0 0 0 1px var(--line)}
 .steps b{display:block;font-size:18px;font-weight:600;letter-spacing:-.01em}
 .steps span{display:block;grid-column:1/-1;color:var(--mut);font-size:15px;margin-top:10px}
 
@@ -316,6 +316,7 @@ body{background:var(--bg);color:var(--ink)}
 .facts>div{background:#fff}
 .steps li,.tile,.rate,.plan,.terms p{box-shadow:0 1px 2px rgba(15,20,30,.04)}
 .steps li::before{border-color:#d5d8dd}
+.facts i,.steps li::before{box-shadow:0 0 0 1px #d5d8dd}
 .reel video,.out video,.pages img{border-color:#e2e4e8}
 .plan{border-color:#e2e4e8}
 .plan.p{border-color:#0b0c0e;box-shadow:0 20px 50px -24px rgba(15,20,30,.35)}
