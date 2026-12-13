@@ -70,7 +70,8 @@ button,input,select,textarea{font-family:inherit}
 .shot video{width:100%;aspect-ratio:16/9;object-fit:cover}
 .shot figcaption{position:absolute;right:12px;top:12px;font-size:12px;font-weight:600;color:#fff;background:rgba(0,0,0,.72);border:1px solid #2a2d33;border-radius:99px;padding:4px 10px}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
-.facts div{padding:18px 10px;text-align:center}
+.facts{padding-inline:max(12px,calc((100% - 960px)/2))}
+.facts div{padding:20px 12px;text-align:center}
 .facts div+div{border-left:1px solid var(--line)}
 .facts b{display:block;font-size:18px;font-weight:600;letter-spacing:-.01em}
 .facts span{display:block;font-size:13px;color:var(--mut);line-height:1.35;margin-top:2px}
@@ -236,7 +237,7 @@ body{font-size:17px}
 .steps span,.tile p,.plan li,.rate p{font-size:16px}
 .faq summary{font-size:17px}.faq p{font-size:16px}
 @media (min-width:960px){
- .hero{padding:96px 0 0}
+ .hero{padding:96px 0 64px}
  .hero .wrap{grid-template-columns:1fr;gap:56px;text-align:center}
  .hero .wrap>div:first-child{max-width:960px;margin:0 auto}
  .hero h1{font-size:68px;line-height:1.04;letter-spacing:-.035em}
@@ -346,13 +347,13 @@ body{background:var(--bg);color:var(--ink)}
   <div class="cta"><a class="btn" href="https://www.tiktok.com/@drawnwise">Watch on TikTok</a><a class="btn line" href="https://www.instagram.com/drawnwise/">Follow on Instagram</a></div>
   <p class="micro by"><img src="avatar.svg" alt="" width="24" height="24"><span>Made by Josh</span></p>
  </div>
- <figure class="out hero-out" style="margin:0 auto"><video src="v-match.mp4" poster="v-match.jpg" autoplay muted loop playsinline preload="auto" aria-label="Drawnwise story: a new hire signs up for her work retirement plan, and her savings jar fills every payday"></video><figcaption><b>The form she almost left blank</b>Plays here without sound</figcaption><button class="pp" type="button" aria-label="Pause video">Pause</button></figure>
+ <figure class="out hero-out" style="margin:0 auto"><video src="v-match.mp4" poster="v-match.jpg" autoplay muted loop playsinline preload="auto" aria-label="Drawnwise story: for every dollar she saves for retirement, her company adds 50 cents"></video><figcaption><b>The form she almost left blank</b>Her first job, one small checkbox</figcaption><button class="pp" type="button" aria-label="Pause video">Pause</button></figure>
 </div></section>
 
 <div class="facts" role="list">
- <div role="listitem"><b>Free</b><span>All stories, no sign-up</span></div>
- <div role="listitem"><b>Short</b><span>About a minute each</span></div>
- <div role="listitem"><b>Checked</b><span>Every number has a public source</span></div>
+ <div role="listitem"><b>Free</b><span>No sign-up</span></div>
+ <div role="listitem"><b>Short</b><span>About a minute</span></div>
+ <div role="listitem"><b>Checked</b><span>Real sources</span></div>
 </div>
 
 <section class="sec" id="stories"><div class="wrap">
