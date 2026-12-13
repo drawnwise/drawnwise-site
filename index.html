@@ -69,12 +69,14 @@ button,input,select,textarea{font-family:inherit}
 .shot{border-radius:14px;overflow:hidden;border:1px solid #23262b;background:#000;box-shadow:0 30px 80px -20px rgba(0,0,0,.8),0 0 80px -30px rgba(255,255,255,.12);position:relative}
 .shot video{width:100%;aspect-ratio:16/9;object-fit:cover}
 .shot figcaption{position:absolute;right:12px;top:12px;font-size:12px;font-weight:600;color:#fff;background:rgba(0,0,0,.72);border:1px solid #2a2d33;border-radius:99px;padding:4px 10px}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
-.facts{padding-inline:max(12px,calc((100% - 960px)/2))}
-.facts div{padding:20px 12px;text-align:center}
-.facts div+div{border-left:1px solid var(--line)}
-.facts b{display:block;font-size:18px;font-weight:600;letter-spacing:-.01em}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:960px;margin:8px auto 0;padding:0 16px}
+.facts>div{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:16px 8px;background:var(--bg2);border:1px solid var(--line);border-radius:14px}
+.facts i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;color:var(--g);background:color-mix(in srgb,var(--g) 14%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,var(--g) 30%,transparent)}
+.facts svg{width:18px;height:18px}
+.facts p{margin:0}
+.facts b{display:block;font-size:16px;font-weight:600;letter-spacing:-.01em}
 .facts span{display:block;font-size:13px;color:var(--mut);line-height:1.35;margin-top:2px}
+@media (min-width:640px){.facts{gap:16px;padding:0 24px}.facts>div{flex-direction:row;text-align:left;gap:14px;padding:18px 20px}.facts i{width:44px;height:44px;flex:none}.facts svg{width:22px;height:22px}}
 
 /* sections */
 .sec{padding:64px 0}
@@ -191,7 +193,7 @@ button,input,select,textarea{font-family:inherit}
  .hero{padding:80px 0 72px}
  .hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:56px;align-items:center}
  .hero h1{font-size:54px}
- .facts b{font-size:24px}.facts span{font-size:14px}
+ .facts b{font-size:19px}.facts span{font-size:14px}
  .sec{padding:96px 0}
  .sec h2{font-size:40px}
  .head{margin-bottom:44px}
@@ -207,7 +209,7 @@ button,input,select,textarea{font-family:inherit}
 .howgrid{display:grid;gap:28px}
 .out{margin:0 auto;width:62%;max-width:300px}
 .out video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;border:1px solid #2a2d33;background:#000}
-.out figcaption{font-size:14px;color:var(--mut);margin-top:12px;line-height:1.4;text-align:center}
+.out figcaption{text-wrap:balance;font-size:14px;color:var(--mut);margin-top:12px;line-height:1.4;text-align:center}
 .out figcaption b{display:block;color:var(--ink);font-weight:600}
 @media (min-width:960px){.howgrid{grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:center}.howgrid .steps{grid-template-columns:1fr}.out{width:100%}}
 
@@ -311,7 +313,7 @@ body{background:var(--bg);color:var(--ink)}
 .pill{border-color:#d5d8dd}
 .hero::before{background-image:radial-gradient(rgba(0,0,0,.09) 1px,transparent 1px)}
 .shot{border-color:#e2e4e8;box-shadow:0 30px 80px -30px rgba(15,20,30,.35),0 2px 8px rgba(15,20,30,.06)}
-.facts{background:#fff}
+.facts>div{background:#fff}
 .steps li,.tile,.rate,.plan,.terms p{box-shadow:0 1px 2px rgba(15,20,30,.04)}
 .steps li::before{border-color:#d5d8dd}
 .reel video,.out video,.pages img{border-color:#e2e4e8}
@@ -359,9 +361,10 @@ body{background:var(--bg);color:var(--ink)}
 </div></section>
 
 <div class="facts" role="list">
- <div role="listitem"><b>Free</b><span>No sign-up</span></div>
- <div role="listitem"><b>Short</b><span>About a minute</span></div>
- <div role="listitem"><b>Checked</b><span>Real sources</span></div>
+ <div role="listitem"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z" fill="currentColor"/></svg></i><p><b>Free</b><span>No sign-up</span></p></div>
+ <div role="listitem"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><p><b>Short</b><span>About a minute</span></p></div>
+ <div role="listitem"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></i><p><b>Checked</b><span>Real sources</span></p></div>
+</div>
 </div>
 
 <section class="sec" id="stories"><div class="wrap">
