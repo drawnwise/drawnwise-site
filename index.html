@@ -98,10 +98,10 @@ button,input,select,textarea{font-family:inherit}
 
 /* steps */
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
-.steps li{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px}
-.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid #3a3d44;font-size:13px;font-weight:600;color:var(--mut);margin-bottom:14px}
+.steps li{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:13px;font-weight:600;color:var(--g);background:color-mix(in srgb,var(--g) 14%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,var(--g) 30%,transparent)}
 .steps b{display:block;font-size:18px;font-weight:600;letter-spacing:-.01em}
-.steps span{display:block;color:var(--mut);font-size:15px;margin-top:4px}
+.steps span{display:block;grid-column:1/-1;color:var(--mut);font-size:15px;margin-top:10px}
 
 /* inside */
 .grid{display:grid;gap:12px}
@@ -381,9 +381,9 @@ body{background:var(--bg);color:var(--ink)}
 <section class="sec" id="how"><div class="wrap">
  <div class="head"><h2>How each video is made.</h2><p class="lede">Here's the process, start to finish. A person decides and checks every step.</p></div>
  <ol class="steps">
-  <li><b>Pick one everyday choice.</b><span>Like ordering delivery again, buying a coffee on the way to work, or putting a little money aside each week.</span></li>
-  <li><b>Make sure the numbers are true.</b><span>When a video says something like "the average credit card charges 22% interest," that number is looked up first on an official site, such as a government one. You can see where every number came from on the <a href="sources.html">sources page</a>.</span></li>
-  <li><b>Draw it, then double-check it.</b><span>The story is drawn as a short animation that moves along with the narrator's voice. Before it's posted, the finished video is checked for wrong numbers, confusing words and text that's hard to read.</span></li>
+  <li><b>Pick one everyday choice.</b><span>Something most people do without thinking, like ordering delivery again, buying coffee on the way to work, or saving a little each week.</span></li>
+  <li><b>Check every number.</b><span>Every number, like "the average credit card charges 22%," is looked up on an official source first. All of them are listed on the <a href="sources.html">sources page</a>.</span></li>
+  <li><b>Draw it, then double-check it.</b><span>The story is animated to match the narrator's voice. Before it's posted, it's checked for wrong numbers, confusing words and hard-to-read text.</span></li>
  </ol>
  <div class="board">
   <h3>What one story looks like: "The jar"</h3>
