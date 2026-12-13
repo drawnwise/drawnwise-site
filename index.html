@@ -264,6 +264,8 @@ body{font-size:17px}
 @media (min-width:900px){.maker{grid-template-columns:120px minmax(0,1fr);gap:40px}.maker .av{width:112px;height:112px}}
 .revs{display:grid;gap:16px}.rev{margin:0;padding:24px;border:1px solid var(--line);border-radius:14px}.rev blockquote{margin:0 0 14px;font-size:18px;line-height:1.5}.rev figcaption{font-size:14px;color:var(--mut)}
 @media (min-width:900px){.revs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rules{margin:28px 0 0}
+.rules h3{margin:0 0 14px;font-size:18px;font-weight:600;letter-spacing:-.01em}
 .board{margin:40px 0 0}
 .board h3{margin:0 0 16px;font-size:18px;font-weight:600;letter-spacing:-.01em}
 .frames{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -345,7 +347,7 @@ body{background:var(--bg);color:var(--ink)}
      Switch-on day: see website/follow-first/SWITCH-ON.md for exactly what gets added. -->
 <header class="hd" id="hd"><div class="wrap">
  <a class="logo" href="#top" aria-label="Drawnwise home"><picture><source srcset="logo-dark.svg" media="(prefers-color-scheme: light)"><img src="logo.svg" alt="Drawnwise"></picture></a>
- <nav class="nav" aria-label="Main"><a href="#about">About</a><a href="#stories">Stories</a><a href="#how">How they're made</a><a href="#standards">Promises</a><a href="#log">Build log</a></nav>
+ <nav class="nav" aria-label="Main"><a href="#about">About</a><a href="#stories">Stories</a><a href="#how">How they're made</a><a href="#log">Build log</a></nav>
  <a class="pill" href="#follow">Follow</a>
 </div></header>
 
@@ -395,6 +397,14 @@ body{background:var(--bg);color:var(--ink)}
   <li><b>Check every number.</b><span>No guesses. Each number comes from an official source, like a government website, and is listed on the <a href="sources.html">sources page</a>.</span></li>
   <li><b>Draw it, then double-check it.</b><span>The story is animated to match the narrator's voice. Before it's posted, it's checked for wrong numbers, confusing words and hard-to-read text.</span></li>
  </ol>
+ <div class="rules" id="standards">
+  <h3>Every video also follows three rules.</h3>
+  <div class="why">
+  <div class="tile"><b>No money promises</b><p>Nobody here promises you'll make money or tells you what to invest in. These are stories about everyday choices.</p></div>
+  <div class="tile"><b>Honest about AI</b><p>The voice you hear is made by AI, and every video's caption says so. Everything else is decided by a person.</p></div>
+  <div class="tile"><b>Mistakes get fixed</b><p>If something is wrong, it gets corrected and noted with the date. Spot one? Email <a href="mailto:hello@drawnwise.com">hello@drawnwise.com</a>.</p></div>
+  </div>
+ </div>
  <div class="board">
   <h3>What one story looks like: "The jar"</h3>
   <ol class="frames" tabindex="0" aria-label="Three frames from The jar">
@@ -406,16 +416,6 @@ body{background:var(--bg);color:var(--ink)}
  </div>
 </div></section>
 
-<section class="sec" id="standards"><div class="wrap">
- <div class="head"><h2>What you can count on.</h2><p class="lede">Four promises every Drawnwise video keeps.</p></div>
- <div class="why">
-  <div class="tile"><b>Real numbers</b><p>Every number is looked up before it goes in a video, and listed on the <a href="sources.html">sources page</a>. If a story uses a made-up example, the video tells you.</p></div>
-  <div class="tile"><b>No money promises</b><p>Nobody here promises you'll make money or tells you what to invest in. These are stories about everyday choices.</p></div>
-  <div class="tile"><b>Honest about AI</b><p>The voice you hear is made by AI, and every video's caption says so. Everything else is decided by a person.</p></div>
-  <div class="tile"><b>Mistakes get fixed</b><p>If something is wrong, it gets corrected and noted with the date. Spot one? Email <a href="mailto:hello@drawnwise.com">hello@drawnwise.com</a>.</p></div>
- </div>
-</div></section>
-
 <section class="sec" id="log"><div class="wrap">
  <div class="head"><h2>The build log.</h2><p class="lede">A dated record of how Drawnwise is being made, including what didn't work.</p></div>
  <ol class="blog">
@@ -424,7 +424,6 @@ body{background:var(--bg);color:var(--ink)}
   <li><time datetime="2026-12-13">Dec 13, 2026</time><span class="kind">Decision</span><p>Decided what each week looks like: four stories about money, two about life lessons, and one that mixes both. Every story starts with a person, not a number.</p></li>
  </ol>
 </div></section>
-
 
 <!-- OPTIONAL (Josh to decide): email signup. Real form = Kit free Newsletter plan embed (10,000 subscribers, unlimited sends).
      Payhip email updates reach buyers only, so Payhip cannot send this newsletter. Remove this section if Josh says no list. -->
