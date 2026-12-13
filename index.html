@@ -94,6 +94,9 @@ button,input,select,textarea{font-family:inherit}
 .reel figcaption{font-size:14px;color:var(--mut);margin-top:10px;line-height:1.4}
 .more{margin:22px 0 0;font-size:14.5px;color:var(--mut)}
 .more a{color:var(--ink);text-underline-offset:3px}
+.more a.btn{color:#08090a;text-decoration:none;margin-left:10px;min-height:44px;padding:0 18px;font-size:15px}
+.micro.alt{margin:12px 0 0;text-align:center}.micro.alt a{color:var(--ink);text-underline-offset:3px}
+@media (min-width:960px){.hero .micro.alt{text-align:center}}
 .reel figcaption b{display:block;color:var(--ink);font-weight:600}
 
 /* steps */
@@ -337,6 +340,7 @@ body{background:var(--bg);color:var(--ink)}
 @media (min-width:900px){.maker{grid-template-columns:120px minmax(0,1fr);gap:40px}.maker .av{width:112px;height:112px}}
 .revs{display:grid;gap:16px}.rev{margin:0;padding:24px;border:1px solid var(--line);border-radius:14px}.rev blockquote{margin:0 0 14px;font-size:18px;line-height:1.5}.rev figcaption{font-size:14px;color:var(--mut)}
 @media (min-width:900px){.revs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.more a.btn{color:#fff}
 
 .sub-form input{background:#fff;border-color:#c9ccd1;color:#0b0c0e}
 }
@@ -349,7 +353,7 @@ body{background:var(--bg);color:var(--ink)}
 <header class="hd" id="hd"><div class="wrap">
  <a class="logo" href="#top" aria-label="Drawnwise home"><picture><source srcset="logo-dark.svg" media="(prefers-color-scheme: light)"><img src="logo.svg" alt="Drawnwise"></picture></a>
  <nav class="nav" aria-label="Main"><a href="#about">About</a><a href="#stories">Stories</a><a href="#how">How they're made</a><a href="#log">Behind the scenes</a></nav>
- <a class="pill" href="#follow">Follow</a>
+ <a class="pill" href="https://www.tiktok.com/@drawnwise">Follow</a>
 </div></header>
 
 <main id="top">
@@ -358,7 +362,8 @@ body{background:var(--bg);color:var(--ink)}
   <span class="eyebrow">Animated life lessons</span>
   <h1>The small choices that shape your life, animated.</h1>
   <p class="sub">Short animated stories about money, habits, work and people. Free, with new ones every week.</p>
-  <div class="cta"><a class="btn" href="https://www.tiktok.com/@drawnwise">Watch on TikTok</a><a class="btn line" href="https://www.instagram.com/drawnwise/">Follow on Instagram</a></div>
+  <div class="cta"><a class="btn" href="https://www.tiktok.com/@drawnwise">Follow on TikTok</a></div>
+  <p class="micro alt">or <a href="https://www.instagram.com/drawnwise/">follow on Instagram</a></p>
   <p class="micro by"><img src="avatar.svg" alt="" width="24" height="24"><span>Made by Josh</span></p>
  </div>
  <figure class="out hero-out" style="margin:0 auto"><video src="v-match.mp4" poster="v-match.jpg" autoplay muted loop playsinline preload="auto" aria-label="Drawnwise story: for every dollar she saves for retirement, her company adds 50 cents"></video><figcaption><b>The form she almost left blank</b>Her first job, one small checkbox</figcaption><button class="pp" type="button" aria-label="Pause video">Pause</button></figure>
@@ -388,7 +393,7 @@ body{background:var(--bg);color:var(--ink)}
   <figure><video src="v-delivery.mp4" data-poster="v-delivery.jpg" muted loop playsinline preload="none" data-lazy aria-label="Video: ordering delivery most nights, about 250 dollars a month"></video><figcaption><b>Delivery most nights</b>Ordering in versus cooking at home</figcaption></figure>
   <figure><video src="v-card.mp4" data-poster="v-card.jpg" muted loop playsinline preload="none" data-lazy aria-label="Video: how a credit card company makes money"></video><figcaption><b>How your card makes money</b>The fee stores pay each time you swipe</figcaption></figure>
  </div>
- <p class="more">New stories go up on <a href="https://www.tiktok.com/@drawnwise">TikTok</a> and <a href="https://www.instagram.com/drawnwise/">Instagram</a>, @drawnwise, with YouTube coming soon.</p>
+ <p class="more">Like these? <a class="btn" href="https://www.tiktok.com/@drawnwise">Follow on TikTok</a></p>
 </div></section>
 
 <section class="sec" id="how"><div class="wrap">
@@ -431,7 +436,8 @@ body{background:var(--bg);color:var(--ink)}
 <section class="sec end" id="follow"><div class="wrap">
  <h2>Follow along.</h2>
  <p class="lede">New stories every week, free. Follow wherever you watch.</p>
- <div class="cta"><a class="btn" href="https://www.tiktok.com/@drawnwise">TikTok</a><a class="btn line" href="https://www.instagram.com/drawnwise/">Instagram</a></div>
+ <div class="cta"><a class="btn" href="https://www.tiktok.com/@drawnwise">Follow on TikTok</a></div>
+ <p class="micro alt">or <a href="https://www.instagram.com/drawnwise/">follow on Instagram</a> · YouTube coming soon</p>
 </div></section>
 
 <section class="sec" id="faq"><div class="wrap">
