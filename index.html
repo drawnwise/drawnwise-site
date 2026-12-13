@@ -200,7 +200,7 @@ button,input,select,textarea{font-family:inherit}
  .grid{grid-template-columns:repeat(3,1fr)}
  .tile.big{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column}
  .tile.big img{flex:1;aspect-ratio:auto;min-height:0}
- .why{grid-template-columns:repeat(4,1fr)}
+ .why{grid-template-columns:repeat(4,1fr)}.rules .why{grid-template-columns:repeat(3,1fr)}
  .honest{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px}
  .end h2{font-size:44px}
 }
@@ -265,6 +265,7 @@ body{font-size:17px}
 .revs{display:grid;gap:16px}.rev{margin:0;padding:24px;border:1px solid var(--line);border-radius:14px}.rev blockquote{margin:0 0 14px;font-size:18px;line-height:1.5}.rev figcaption{font-size:14px;color:var(--mut)}
 @media (min-width:900px){.revs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .rules{margin:28px 0 0}
+@media (min-width:640px) and (max-width:959px){.rules .why{grid-template-columns:repeat(3,1fr)}}
 .rules h3{margin:0 0 14px;font-size:18px;font-weight:600;letter-spacing:-.01em}
 .board{margin:40px 0 0}
 .board h3{margin:0 0 16px;font-size:18px;font-weight:600;letter-spacing:-.01em}
