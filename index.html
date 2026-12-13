@@ -262,6 +262,14 @@ body{font-size:17px}
 @media (min-width:900px){.maker{grid-template-columns:120px minmax(0,1fr);gap:40px}.maker .av{width:112px;height:112px}}
 .revs{display:grid;gap:16px}.rev{margin:0;padding:24px;border:1px solid var(--line);border-radius:14px}.rev blockquote{margin:0 0 14px;font-size:18px;line-height:1.5}.rev figcaption{font-size:14px;color:var(--mut)}
 @media (min-width:900px){.revs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.board{margin:40px 0 0}
+.board h3{margin:0 0 16px;font-size:18px;font-weight:600;letter-spacing:-.01em}
+.frames{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.frames img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#0b0b0d}
+.frames p{margin:12px 0 0;font-size:15px;line-height:1.45;color:var(--mut)}
+.frames p b{display:block;color:var(--ink);font-weight:600;font-size:14px;margin-bottom:2px}
+.board .fine{margin:16px 0 0;font-size:13px;color:var(--mut)}
+@media (max-width:639px){.frames{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.frames li{scroll-snap-align:start}}
 .lesson{margin:22px 0 0;max-width:880px}.lesson video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:#000}.lesson figcaption{font-size:14px;color:var(--mut);margin-top:10px;line-height:1.5}.lesson figcaption b{color:var(--ink);font-weight:600;margin-right:6px}
 .mods{list-style:none;margin:0;padding:0;display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .mods li{background:var(--bg);padding:18px 20px;display:grid;grid-template-columns:40px 1fr;column-gap:12px;align-items:baseline;align-content:start}
@@ -374,7 +382,15 @@ body{background:var(--bg);color:var(--ink)}
   <li><b>Make sure the numbers are true.</b><span>When a video says something like "the average credit card charges 22% interest," that number is looked up first on an official site, such as a government one. You can see where every number came from on the <a href="sources.html">sources page</a>.</span></li>
   <li><b>Draw it, then double-check it.</b><span>The story is drawn as a short animation that moves along with the narrator's voice. Before it's posted, the finished video is checked for wrong numbers, confusing words and text that's hard to read.</span></li>
  </ol>
- <figure class="lesson"><img src="bts-frames.jpg" alt="Five frames from one Drawnwise story: a figure beside a jar that fills with coins as the years pass" width="1350" height="420" loading="lazy" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line)"><figcaption><b>What a story looks like.</b>Five still frames from one video, "The jar": coins pile up in a jar as the years go by.</figcaption></figure>
+ <div class="board">
+  <h3>What one story looks like: "The jar"</h3>
+  <ol class="frames">
+   <li><img src="jar-1.jpg" alt="Dana, age 25, beside an empty jar, with a $300 payday" width="540" height="520" loading="lazy"><p><b>Age 25</b>Dana starts putting $300 a month into the jar.</p></li>
+   <li><img src="jar-2.jpg" alt="Age 35: she has put in $36,000 and the jar holds $51,925" width="540" height="520" loading="lazy"><p><b>Age 35</b>She's put in $36,000. The jar holds $51,925.</p></li>
+   <li><img src="jar-3.jpg" alt="Age 65: a full jar of $787,000, mostly green growth coins" width="540" height="520" loading="lazy"><p><b>Age 65</b>The jar holds $787,000. Only $144,000 of it is money she put in.</p></li>
+  </ol>
+  <p class="fine">Example character. $300 a month, 7% average yearly return, compounded monthly. Not guaranteed, and not financial advice.</p>
+ </div>
 </div></section>
 
 <section class="sec" id="standards"><div class="wrap">
