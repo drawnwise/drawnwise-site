@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="color-scheme" content="dark light"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Sunday story · Drawnwise</title>
+<meta name="description" content="One short animated story in your inbox every Sunday. Free, one email a week.">
+<!-- Remove this noindex line the day the form goes live. -->
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-Regular.woff2) format('woff2')}@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-Medium.woff2) format('woff2')}@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-SemiBold.woff2) format('woff2')}@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/inter-Bold.woff2) format('woff2')}
+
+*{box-sizing:border-box}body{margin:0;background:#08090a;color:#f5f6f7;font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+header{border-bottom:1px solid #1d2024}header div{max-width:760px;margin:0 auto;padding:0 20px;height:60px;display:flex;align-items:center;justify-content:space-between}
+header img{height:24px}header a{color:#a3a8b3;font-size:14.5px;text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:48px 20px 64px}h1{font-size:36px;font-weight:600;letter-spacing:-.025em;margin:0 0 6px;line-height:1.1}
+.d{color:#7b808b;font-size:14px;margin:0 0 32px}.draft{display:inline-block;font-size:12px;font-weight:600;background:#2a2410;color:#f5d97a;border:1px solid #5c4d16;border-radius:99px;padding:3px 10px;margin-bottom:18px}
+h2{font-size:19px;font-weight:600;margin:32px 0 6px}p,li{color:#c3c7cf}a{color:#4ade80}
+footer{border-top:1px solid #1d2024;color:#7b808b;font-size:13.5px;text-align:center;padding:24px 20px}
+@media (prefers-color-scheme: light){
+body{background:#fbfbfa;color:#0b0c0e}header,footer{border-color:#e7e8eb}header a{color:#4d525b}
+.d,footer{color:#5f646d}p,li,.lead{color:#3f444c}a{color:#15803d}
+.draft{background:#fff7db;color:#6b5300;border-color:#e8d48a}
+ol.steps li,.note{border-color:#e7e8eb;background:#fff}ol.steps li::before{border-color:#d5d8dd;color:#0b0c0e}ol.steps b{color:#0b0c0e}
+}
+
+.hero{max-width:520px}.still{width:100%;border-radius:14px;margin:0 0 26px;display:block;aspect-ratio:1/1;object-fit:cover;object-position:50% 25%}
+.lead{color:#c3c7cf;margin:0 0 24px}
+label{display:block;font-weight:600;font-size:14px;margin:16px 0 6px}.opt{font-weight:400;color:#7b808b}
+input{width:100%;min-height:50px;border-radius:12px;border:1px solid #2a2e34;background:#111316;color:inherit;padding:0 16px;font:16px Inter,system-ui,sans-serif}
+input:focus{outline:2px solid #4ade80;outline-offset:1px}
+button{width:100%;min-height:52px;margin-top:18px;border:0;border-radius:12px;background:#f5f6f7;color:#08090a;font:600 16px Inter,system-ui,sans-serif;cursor:pointer}
+.micro{font-size:13px;color:#7b808b;text-align:center;margin-top:12px}
+ul.what{padding-left:20px;margin:28px 0 0}ul.what li{margin:4px 0}
+@media (prefers-color-scheme: light){input{background:#fff;border-color:#c9ccd1}button{background:#0b0c0e;color:#fff}.lead{color:#3f444c}.micro,.opt{color:#5f646d}}
+</style></head><body>
+<header><div><a href="/"><picture><source srcset="logo-dark.svg" media="(prefers-color-scheme: light)"><img src="logo.svg" alt="Drawnwise"></picture></a><a href="/">Back to Drawnwise</a></div></header>
+<main><div class="hero">
+<img class="still" src="v-text.jpg" alt="A still from the story The text you keep deleting">
+<h1>One short story, every Sunday.</h1>
+<p class="lead">The week's best animated story in your inbox: the moment it turns on, what the research says, and a line on how it was made. Free. One email a week.</p>
+<!-- KIT FORM: replace FORM_ID with the Kit form id (Kit > Grow > Landing pages & forms > the form > Embed > HTML).
+     Kit's HTML embed posts to https://app.kit.com/forms/FORM_ID/subscriptions with field email_address.
+     The optional topic field needs a Kit custom field named "topic" (fields[topic]). -->
+<form action="https://app.kit.com/forms/FORM_ID/subscriptions" method="post" data-not-live>
+<label for="email">Email</label><input id="email" name="email_address" type="email" autocomplete="email" required placeholder="you@example.com">
+<label for="topic">A moment you'd like to see animated <span class="opt">(optional)</span></label><input id="topic" name="fields[topic]" type="text" maxlength="140" placeholder="e.g. the first day at a new job">
+<button type="submit">Send me Sunday's story</button>
+</form>
+<p class="micro">Unsubscribe in one click. <a href="privacy.html">Privacy</a></p>
+<ul class="what"><li>One email, Sunday mornings.</li><li>Just the story. No hype, no daily emails.</li><li>Your address is never sold or shared.</li></ul>
+</div></main>
+<footer>© 2026 Drawnwise · hello@drawnwise.com</footer>
+<script>document.querySelectorAll('form[data-not-live]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('button').textContent='Not live yet';}));</script>
+</body></html>
