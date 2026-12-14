@@ -307,6 +307,11 @@ body{font-size:17px}
 .sub-form input{flex:1 1 220px;min-height:50px;border-radius:12px;border:1px solid #34373d;background:var(--bg2);color:var(--ink);padding:0 16px;font-size:16px}
 .sub-form .btn{flex:0 0 auto}
 .why .tile a{color:var(--ink)}
+.bycard{display:flex;gap:16px;align-items:flex-start;max-width:880px;margin:0 0 28px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--bg2)}
+.bycard img{width:52px;height:52px;border-radius:50%;flex:none;border:1px solid var(--line)}
+.bycard b{display:block;font-size:16px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.bycard p{margin:0;font-size:15px;line-height:1.55;color:var(--mut)}
+.bycard .meta{margin-top:8px;font-size:13px;color:var(--dim)}
 @media (prefers-color-scheme: light){
 
 /* LIGHT THEME (comparison version) */
@@ -352,7 +357,7 @@ body{background:var(--bg);color:var(--ink)}
      Switch-on day: see website/follow-first/SWITCH-ON.md for exactly what gets added. -->
 <header class="hd" id="hd"><div class="wrap">
  <a class="logo" href="#top" aria-label="Drawnwise home"><picture><source srcset="logo-dark.svg" media="(prefers-color-scheme: light)"><img src="logo.svg" alt="Drawnwise"></picture></a>
- <nav class="nav" aria-label="Main"><a href="#stories">Stories</a><a href="#how">How they're made</a><a href="#log">Behind the scenes</a><a href="#about">About</a></nav>
+ <nav class="nav" aria-label="Main"><a href="#stories">Stories</a><a href="#how">How they're made</a><a href="#log">Behind the scenes</a></nav>
  <a class="pill" href="#follow">Follow</a>
 </div></header>
 
@@ -413,6 +418,7 @@ body{background:var(--bg);color:var(--ink)}
 
 <section class="sec" id="log"><div class="wrap">
  <div class="head"><h2>Behind the scenes.</h2><p class="lede">Short notes on what's working, what isn't, and what changed because of it.</p></div>
+ <div class="bycard"><img src="avatar.svg" alt="" width="52" height="52"><div><b>Who's behind it</b><p>I'm Josh. I started Drawnwise, a channel of short animated stories about the everyday choices that add up. I run it alone. I make every decision, and AI tools help with drafts, checks and turning scenes into video.</p><p class="meta">New stories every week · Last updated Dec 13, 2026</p></div></div>
  <ol class="blog">
   <li><time datetime="2026-12-13">Dec 13, 2026</time><span class="kind r">Lesson</span><p>Early test viewers couldn't tell what a video was about until the very end. Now every video makes its point in the first few seconds.</p></li>
   <li><time datetime="2026-12-13">Dec 13, 2026</time><span class="kind">Test</span><p>Every video goes through a checklist before it goes up. In a test, I hid 8 mistakes in practice videos. The checklist caught all 8.</p></li>
@@ -441,14 +447,6 @@ body{background:var(--bg);color:var(--ink)}
  </div>
 </div></section>
 
-<section class="sec" id="about"><div class="wrap maker">
- <img class="av" src="avatar.svg" alt="" width="88" height="88">
- <div>
-  <h2>Who's behind it.</h2>
-  <p class="lede">I'm Josh. I started Drawnwise, a channel of short animated stories about the everyday choices that add up. I run it alone. I make every decision, and AI tools help with drafts, checks and turning scenes into video.</p>
-  <dl class="log"><div><dt>New stories</dt><dd>Every week</dd></div><div><dt>Last updated</dt><dd>Dec 13, 2026</dd></div></dl>
- </div>
-</div></section>
 </main>
 
 <footer class="ft"><div class="wrap">
