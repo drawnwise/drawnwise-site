@@ -411,9 +411,9 @@ body{background:var(--bg);color:var(--ink)}
 <section class="sec" id="log"><div class="wrap">
  <div class="head"><h2>Behind the scenes.</h2><p class="lede">Short notes on what's working, what isn't, and what changed because of it.</p></div>
   <ol class="blog">
-  <li><time datetime="2026-12-13">Dec 13, 2026</time><span class="kind r">Lesson</span><p>Early test viewers couldn't tell what a video was about until the very end. Now every video makes its point in the first few seconds.</p></li>
-  <li><time datetime="2026-12-13">Dec 13, 2026</time><span class="kind">Test</span><p>Every video goes through a checklist before it goes up. In a test, I hid 8 mistakes in practice videos. The checklist caught all 8.</p></li>
-  <li><time datetime="2026-12-13">Dec 13, 2026</time><span class="kind">Plan</span><p>Each week: stories from different parts of life, like people, work, habits, mindset and money.</p></li>
+  <li><time datetime="2026-12-18">Dec 18, 2026</time><span class="kind r">Lesson</span><p>The simplest drawings read best. Every prop is now a clean white outline, with color only where it means something.</p></li>
+  <li><time datetime="2026-12-17">Dec 17, 2026</time><span class="kind">Test</span><p>I tested two ways to voice a story: one sentence at a time, or a few together. Together sounded more like someone talking, so every video is voiced that way now.</p></li>
+  <li><time datetime="2026-12-20">Dec 20, 2026</time><span class="kind">Plan</span><p>Christmas week: a new story every day through Dec 27, each one written for the day it goes up.</p></li>
  </ol>
 </div></section>
 
@@ -422,7 +422,7 @@ body{background:var(--bg);color:var(--ink)}
  <div>
   <h2>Who's behind it.</h2>
   <p class="lede">I'm Josh. I started Drawnwise, a channel of short animated stories about the everyday choices that add up. I run it alone. I make every decision, and AI tools help with drafts, checks and turning scenes into video.</p>
-  <dl class="log"><div><dt>New stories</dt><dd>Every week</dd></div><div><dt>Last updated</dt><dd>Dec 13, 2026</dd></div></dl>
+  <dl class="log"><div><dt>New stories</dt><dd>Every week</dd></div><div><dt>Last updated</dt><dd>Dec 20, 2026</dd></div></dl>
  </div>
 </div></section>
 
@@ -471,7 +471,7 @@ body{background:var(--bg);color:var(--ink)}
  var f=document.getElementById('news');if(f)f.addEventListener('submit',function(){f.querySelector('.micro').textContent='Preview only: the real form is connected when the site goes live.'});
 })();
 </script>
-<!-- XMAS START: light holiday touch. Turns itself off on Dec 26, 2026. Delete this block any time after. -->
+<!-- XMAS START: light holiday touch. Turns itself off on Dec 28, 2026 (last day shown: Dec 27). Delete this block any time after. -->
 <style>
 .xm-lights{position:absolute;left:0;right:0;top:0;height:46px;width:100%;pointer-events:none;opacity:.92}
 .xm-lights circle{animation:xm-tw 3.2s ease-in-out infinite;filter:drop-shadow(0 0 4px currentColor)}
@@ -489,7 +489,7 @@ body{background:var(--bg);color:var(--ink)}
 </style>
 <script>
 (function(){
- if(new Date()>=new Date(2026,11,26)) return;
+ if(new Date()>=new Date(2026,11,28)) return;
  var d=document, h=d.querySelector('.hero'); if(!h) return; d.documentElement.classList.add('xm');
  var cols=['#f87171','#fbbf24','#4ade80','#f5f6f7'], n=14, s='<svg class="xm-lights" viewBox="0 0 1400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 Q350 40 700 8 Q1050 40 1400 6" fill="none" stroke="#7b808b" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>';
  var box=d.createElement('div'); box.innerHTML=s; var svg=box.firstChild, p=svg.querySelector('path'); h.insertBefore(svg,h.firstChild);
