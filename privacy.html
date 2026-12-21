@@ -1,36 +1,54 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta name="color-scheme" content="dark light"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy · Drawnwise</title>
-<meta name="claude:search" content="Draft privacy policy page for the Drawnwise store, in the site's dark style.">
+<meta name="description" content="What drawnwise.com collects (nothing that identifies you), who hosts it, and how to get in touch.">
+<link rel="canonical" href="https://www.drawnwise.com/privacy.html">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-Regular.woff2) format('woff2')}@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-Medium.woff2) format('woff2')}@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-SemiBold.woff2) format('woff2')}@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/inter-Bold.woff2) format('woff2')}
-
-*{box-sizing:border-box}body{margin:0;background:#08090a;color:#f5f6f7;font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-header{border-bottom:1px solid #1d2024}header div{max-width:760px;margin:0 auto;padding:0 20px;height:60px;display:flex;align-items:center;justify-content:space-between}
-header img{height:24px}header a{color:#a3a8b3;font-size:14.5px;text-decoration:none}
-main{max-width:760px;margin:0 auto;padding:48px 20px 64px}h1{font-size:36px;font-weight:600;letter-spacing:-.025em;margin:0 0 6px;line-height:1.1}
-.d{color:#7b808b;font-size:14px;margin:0 0 32px}.draft{display:inline-block;font-size:12px;font-weight:600;background:#2a2410;color:#f5d97a;border:1px solid #5c4d16;border-radius:99px;padding:3px 10px;margin-bottom:18px}
-h2{font-size:19px;font-weight:600;margin:32px 0 6px}p,li{color:#c3c7cf}a{color:#4ade80}
-footer{border-top:1px solid #1d2024;color:#7b808b;font-size:13.5px;text-align:center;padding:24px 20px}
-@media (prefers-color-scheme: light){
-body{background:#fbfbfa;color:#0b0c0e}header,footer{border-color:#e7e8eb}header a{color:#4d525b}
-.d,footer{color:#5f646d}p,li,.lead{color:#3f444c}a{color:#15803d}
-.draft{background:#fff7db;color:#6b5300;border-color:#e8d48a}
-ol.steps li,.note{border-color:#e7e8eb;background:#fff}ol.steps li::before{border-color:#d5d8dd;color:#0b0c0e}ol.steps b{color:#0b0c0e}
-}
-</style></head><body>
-<header><div><a href="/"><picture><source srcset="logo-dark.svg" media="(prefers-color-scheme: light)"><img src="logo.svg" alt="Drawnwise"></picture></a><a href="/">Back to Drawnwise</a></div></header>
-<main><h1>Privacy policy</h1><p class="d">Last updated December 13, 2026</p>
-<h2>What this site collects</h2>
-<p>Nothing that identifies you. There are no accounts, no sign-up forms, no ads and no tracking cookies on this site.</p>
-<h2>Hosting</h2>
-<p>The site is hosted by GitHub Pages. Like any web host, it handles your IP address and basic browser details so it can deliver the page and protect the site from attacks.</p>
-<h2>Fonts</h2>
-<p>The Inter typeface is served from this site, so loading the page sends nothing to Google or any other font service.</p>
-<h2>Links to other sites</h2>
-<p>The TikTok and Instagram buttons take you to those apps, which have their own privacy policies.</p>
-<h2>Email</h2>
-<p>If you email hello@drawnwise.com, your message is kept only to reply to you. It is never sold or shared.</p>
-<h2>Changes</h2>
-<p>If this site ever adds an email list or a shop, this page will be updated first, with the date above.</p>
-</main><footer>© 2026 Drawnwise · hello@drawnwise.com</footer></body></html>
+:root{--bg:#08090a;--bg2:#0e1012;--ink:#f5f6f7;--txt:#c3c7cf;--mut:#a3a8b3;--dim:#7b808b;--line:#1d2024;--line2:#2a2d33;--g:#4ade80}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}:focus-visible{outline:2px solid var(--g);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hd{position:sticky;top:0;z-index:10;background:rgba(8,9,10,.8);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}.hd img{height:26px;width:auto;display:block}
+.back{font-size:14.5px;font-weight:500;color:var(--mut);text-decoration:none;display:inline-flex;align-items:center;gap:6px;padding:10px 0}.back:hover{color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:64px 20px 88px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--mut);border:1px solid var(--line2);border-radius:99px;padding:5px 12px}
+h1{font-size:40px;line-height:1.08;font-weight:600;letter-spacing:-.03em;margin:16px 0 10px}
+.d{color:var(--dim);font-size:14.5px;margin:0}
+.short{margin:36px 0 12px;border:1px solid var(--line);background:var(--bg2);border-radius:16px;padding:24px}
+.short h2{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:0 0 16px;border:0;padding:0}
+.short ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.short li{display:flex;gap:14px;align-items:center;color:var(--ink);font-weight:500}
+.ic{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;color:var(--mut)}
+section{border-top:1px solid var(--line);padding:28px 0 6px;margin-top:22px}
+section h2{font-size:20px;font-weight:600;letter-spacing:-.01em;margin:0 0 8px;display:flex;align-items:center;gap:12px}
+.n{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;font-size:13px;font-weight:600;color:var(--mut)}
+p{color:var(--txt);margin:0 0 14px}section p,.tbl{margin-left:40px}
+section a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--dim);text-underline-offset:3px}
+.tbl{border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14.5px;margin-bottom:14px}
+.tbl>div{display:grid;grid-template-columns:1.1fr 1.2fr 1.5fr;gap:12px;padding:12px 16px;border-top:1px solid var(--line);color:var(--txt)}
+.tbl>div:first-child{border-top:0}.tbl .th{background:var(--bg2);color:var(--dim);font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}.tbl b{color:var(--ink);font-weight:600}
+.ft{border-top:1px solid var(--line);padding:28px 0 40px;font-size:13.5px;color:var(--dim)}
+.ft .row{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}.ft nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+.ft a{color:var(--mut);text-decoration:none;display:inline-block;padding:4px 0}.ft a:hover{color:var(--ink)}.ft p{margin:18px 0 0;font-size:12.5px;line-height:1.55;max-width:60em;color:var(--dim)}.ft img{height:20px;width:auto;display:block}
+.toc{display:none}
+@media (min-width:720px){h1{font-size:48px}.short ul{grid-template-columns:repeat(3,1fr)}.short li{flex-direction:column;align-items:flex-start;gap:12px}}
+@media (max-width:560px){main{padding-top:44px}section p,.tbl{margin-left:0}.tbl>div{grid-template-columns:1fr;gap:2px}.tbl .th{display:none}.tbl span:nth-child(2){color:var(--mut)}}
+@media (min-width:1040px){.withtoc{max-width:1160px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:200px minmax(0,760px);gap:56px;justify-content:start}.withtoc main{margin:0;padding-left:0;padding-right:0}.withtoc .toc{display:block;position:sticky;top:96px;align-self:start;margin-top:8px}
+.toc p{font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin:0 0 12px}.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}.toc a{display:block;padding:7px 0 7px 16px;font-size:14.5px;color:var(--mut);text-decoration:none}.toc a:hover{color:var(--ink)}}
+@media (prefers-color-scheme:light){:root{--bg:#fbfbfa;--bg2:#fff;--ink:#0b0c0e;--txt:#3f444c;--mut:#4d525b;--dim:#5f646d;--line:#e7e8eb;--line2:#d5d8dd;--g:#15803d}.hd{background:rgba(251,251,250,.85)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style></head><body>
+<header class="hd"><div class="wrap"><a href="/" aria-label="Drawnwise home"><picture><source srcset="logo-dark.svg" media="(prefers-color-scheme: light)"><img src="logo.svg" alt="Drawnwise"></picture></a><a class="back" href="/"><span aria-hidden="true">&larr;</span> Back to Drawnwise</a></div></header>
+<div class=""><main>
+<span class="eyebrow">Legal</span>
+<h1>Privacy policy</h1>
+<p class="d">Last updated December 20, 2026</p>
+<div class="short"><h2>The short version</h2><ul><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0"/></svg></span>No accounts or sign-ups</li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M10.6 6.2A9.8 9.8 0 0 1 12 6c5.5 0 9 6 9 6a15 15 0 0 1-3 3.6M6.5 7.6C4.300 9.200 3 12 3 12s3.500 6 9 6c1.200 0 2.300-.3 3.300-.7M9.900 9.900a3 3 0 0 0 4.200 4.200"/></svg></span>No ads or tracking cookies</li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h12v9H6zM8.500 11V8a3.500 3.500 0 0 1 7 0v3"/></svg></span>Nothing sold or shared</li></ul></div>
+<section id="collect"><h2><span class="n">1</span>What this site collects</h2><p>Nothing that identifies you. There are no accounts, no sign-up forms, no ads and no tracking cookies on this site.</p></section><section id="hosting"><h2><span class="n">2</span>Hosting</h2><p>The site is hosted by GitHub Pages. Like any web host, it handles your IP address and basic browser details so it can deliver the page and protect the site from attacks.</p></section><section id="fonts"><h2><span class="n">3</span>Fonts</h2><p>The Inter typeface is served from this site, so loading the page sends nothing to Google or any other font service.</p></section><section id="links"><h2><span class="n">4</span>Links to other sites</h2><p>The TikTok and Instagram buttons take you to those apps, which have their own privacy policies.</p></section><section id="email"><h2><span class="n">5</span>Email</h2><p>If you email <a href="mailto:hello@drawnwise.com">hello@drawnwise.com</a>, your message is kept only to reply to you. It is never sold or shared.</p></section><section id="who"><h2><span class="n">6</span>Who else is involved</h2><div class="tbl" role="table" aria-label="Services this site relies on"><div role="row" class="th"><span role="columnheader">Service</span><span role="columnheader">What it does</span><span role="columnheader">What it sees</span></div><div role="row"><span role="cell"><b>GitHub Pages</b></span><span role="cell">Delivers this site</span><span role="cell">IP address and browser details</span></div><div role="row"><span role="cell"><b>TikTok, Instagram</b></span><span role="cell">Where the videos live</span><span role="cell">Nothing, unless you tap a button</span></div><div role="row"><span role="cell"><b>Google Workspace</b></span><span role="cell">Runs the email inbox</span><span role="cell">Only emails you choose to send</span></div></div></section><section id="changes"><h2><span class="n">7</span>Changes</h2><p>If this site ever adds an email list or a shop, this page will be updated first, with a new date at the top.</p></section><section id="contact"><h2><span class="n">8</span>Questions</h2><p>Email <a href="mailto:hello@drawnwise.com">hello@drawnwise.com</a> and a person will reply.</p></section>
+</main></div>
+<footer class="ft"><div class="wrap">
+ <div class="row"><picture><source srcset="logo-dark.svg" media="(prefers-color-scheme: light)"><img src="logo.svg" alt="Drawnwise"></picture><nav aria-label="Footer"><a href="/">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="mailto:hello@drawnwise.com">hello@drawnwise.com</a></nav></div>
+ <p>© 2026 Drawnwise. All rights reserved. Short animated stories for general education, made by one person with help from AI tools. Nothing here is financial, medical, legal or other professional advice.</p>
+</div></footer></body></html>
